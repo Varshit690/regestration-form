@@ -1,0 +1,31 @@
+/* Custom CSS Enhancements */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+input, button {
+  transition: all 0.2s ease-in-out;
+}
+input:focus {
+  outline: none;
+  box-shadow: 0 0 6px rgba(37, 99, 235, 0.6); /* Blue glow */
+  border-color: #2563eb;
+}
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+table {
+  border-collapse: collapse;
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+thead tr {
+  background: linear-gradient(90deg, #3b82f6, #2563eb);
+  color: white;
+}
+tbody tr:nth-child(even) {
+  background-color: #f9fafb;
+}
+tbody tr:hover {
+  background-color: #e0f2fe;
+}
